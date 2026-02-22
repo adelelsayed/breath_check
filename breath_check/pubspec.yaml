@@ -1,0 +1,41 @@
+name: breathe_check
+description: Pediatric respiratory sound classifier using HeAR-based deep learning.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Audio recording (v6 - all platform packages in sync)
+  record: ^6.1.2
+
+  # On-device ML inference
+  flutter_onnxruntime: ^1.6.3 
+
+  # File & path utilities
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # Permissions
+  permission_handler: ^12.0.1
+
+  # State management
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/model/classifier.onnx
+    - assets/model/classifier.onnx.data
+    - assets/model/model_config.json
